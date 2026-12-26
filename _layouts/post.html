@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="reading-page">
+  <header>
+    <a class="back-home" href="{{ '/' | relative_url }}" aria-label="Home">{{ site.theme_config.back_home_text }}</a>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.date %}
+      <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+    {% endif %}
+  </header>
+  <div class="reading-content">
+    {{ content }}
+  </div>
+</article>

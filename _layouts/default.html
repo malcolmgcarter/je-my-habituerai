@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+  {%- include head.html -%}
+  <body>
+    <div class="wrapper">
+      <main class="page-content" aria-label="Content">
+        {{ content }}
+      </main>
+      <footer class="site-footer">
+        <nav aria-label="Profile links">
+          <ul>
+            {% for link in site.data.profile_links %}
+              <li>
+                <a href="{{ link.url | escape }}">
+                  {% include profile_icon.html icon=link.icon label=link.label %}
+                  <span>{{ link.label | escape }}</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{% assign image_file = site.static_files | where: 'path', include.file | first %}
+<figure>
+  {% if image_file %}
+    <img src="{{ include.file | relative_url }}" alt="{{ include.caption | escape }}" loading="lazy">
+    <figcaption><a href="{{ include.source }}">{{ include.caption | escape }}</a></figcaption>
+  {% else %}
+    <figcaption class="missing-image"><a href="{{ include.source }}">{{ include.caption | escape }}</a></figcaption>
+  {% endif %}
+</figure>

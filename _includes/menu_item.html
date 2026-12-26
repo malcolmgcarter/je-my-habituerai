@@ -1,0 +1,23 @@
+<ul>
+  {% for item in include.collection %}
+    <li>
+      {% if item.url %}
+        {% assign first_character = item.url | slice: 0 %}
+        {% assign first_two_characters = item.url | slice: 0, 2 %}
+        {% if first_character == '/' and first_two_characters != '//' %}
+          <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        {% else %}
+          <a href="{{ item.url }}">{{ item.title }}</a>
+        {% endif %}
+      {% else %}
+        {{ item.title }}
+      {% endif %}
+      {% if item.post_list == true %}
+        {% include post_list.html %}
+      {% endif %}
+      {% if item.entries and item.entries != empty %}
+        {% include menu_item.html collection=item.entries %}
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

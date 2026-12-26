@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<header class="home-header">
+  <div class="site-banner">
+    <img src="{{ '/assets/header.png' | relative_url }}" alt="" width="1200" height="300">
+  </div>
+  <h1>{{ site.title | escape }}</h1>
+  {% if site.theme_config.show_description == true %}
+    <p>{{ site.description | escape }}</p>
+  {% endif %}
+</header>
+
+<nav class="home-menu" aria-label="Site menu">
+  {% include menu_item.html collection=site.data.menu.entries %}
+</nav>
+
+{{ content }}

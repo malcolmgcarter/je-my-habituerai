@@ -1,0 +1,8 @@
+entries:
+  - title: About
+    url: /about/
+  - title: Posts
+    url: false
+    post_list: true
+  - title: RSS
+    url: /feed.xml

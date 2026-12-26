@@ -1,0 +1,17 @@
+title: "je m'y habituerai"
+description: Some things I'm interested in.
+lang: en
+author: ""
+email: ""
+url: ""
+favicon: favicon.png
+theme: no-style-please
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+permalink: /posts/:title/
+theme_config:
+  appearance: auto
+  back_home_text: ".."
+  date_format: "%Y-%m-%d"
+  show_description: true
