@@ -178,3 +178,49 @@ a:visited {
 .profile-icon--rym {
   color: #175da8;
 }
+
+.wittgenstein-intro {
+  display: grid;
+  grid-template-columns: clamp(2.25rem, 8vw, 2.75rem) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-medium);
+}
+
+.wittgenstein-intro p {
+  margin: 0 0 var(--space-medium);
+}
+
+.wittgenstein-resources {
+  list-style: none;
+  display: grid;
+  gap: var(--space-small);
+  margin: 0;
+  padding: 0;
+}
+
+.wittgenstein-resources span {
+  display: block;
+  color: #555;
+  font-size: 0.875rem;
+}
+
+.reading-content > .wittgenstein-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--space-medium);
+  margin-block-start: var(--space-large);
+}
+
+.wittgenstein-gallery img {
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  object-position: center;
+  background: #f5f4f1;
+}
+
+@media (max-width: 380px) {
+  .reading-content > .wittgenstein-gallery {
+    gap: var(--space-small);
+  }
+}
