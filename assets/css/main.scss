@@ -10,6 +10,7 @@
 }
 
 body {
+  margin: 0;
   font-family: Helvetica, Arial, sans-serif;
   font-size: 1.125rem;
   line-height: 1.65;
@@ -92,6 +93,10 @@ a:visited {
 .reading-page time {
   color: #555;
   font-size: 0.875rem;
+}
+
+.reading-page {
+  overflow-wrap: anywhere;
 }
 
 .reading-page header {
@@ -219,8 +224,31 @@ a:visited {
   background: #f5f4f1;
 }
 
-@media (max-width: 380px) {
+@media (max-width: 540px) {
+  .reading-page {
+    font-size: 1rem;
+  }
+
+  .reading-page h1 {
+    font-size: clamp(1.5rem, 6vw, 1.875rem);
+  }
+
+  .back-home {
+    display: inline-grid;
+    place-items: center start;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+  }
+
+  .wittgenstein-intro {
+    gap: 0.75rem;
+  }
+
   .reading-content > .wittgenstein-gallery {
-    gap: var(--space-small);
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .wittgenstein-gallery img {
+    aspect-ratio: auto;
   }
 }
