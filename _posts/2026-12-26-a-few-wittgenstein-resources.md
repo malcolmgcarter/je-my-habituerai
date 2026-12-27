@@ -4,7 +4,9 @@ title: A Few Wittgenstein Resources
 ---
 
 <div class="wittgenstein-intro">
-  <img src="{{ '/assets/wittgenstein/sidebar.png' | relative_url }}" width="72" height="452" alt="Narrow black-and-white portrait with colored German lettering">
+  <div class="wittgenstein-sidebar">
+    <img src="{{ '/assets/wittgenstein/sidebar.png' | relative_url }}" width="72" height="452" alt="Narrow black-and-white portrait with colored German lettering">
+  </div>
   <div>
     <p>Two hypertext editions of the <em>Tractatus</em>, and a multilingual resource library.</p>
     <ul class="wittgenstein-resources">
