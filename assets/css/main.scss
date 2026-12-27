@@ -266,3 +266,20 @@ a:visited {
     aspect-ratio: auto;
   }
 }
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--space-large) var(--space-medium);
+}
+
+.photo-gallery figure {
+  margin: 0;
+}
+
+@media (max-width: 540px) {
+  .photo-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
